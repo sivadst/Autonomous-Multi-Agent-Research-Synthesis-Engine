@@ -1,0 +1,20 @@
+# Research Report: {{ query }}
+
+## Executive Summary
+{{ executive_summary }}
+
+## Key Findings
+{% for finding in key_findings %}
+- {{ finding }}
+{% endfor %}
+
+## Detailed Analysis
+{{ detailed_analysis }}
+
+## Limitations
+{{ limitations }}
+
+## References
+{% for ref in references %}
+- {{ ref }}
+{% endfor %}
