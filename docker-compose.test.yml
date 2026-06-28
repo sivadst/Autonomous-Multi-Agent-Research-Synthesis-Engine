@@ -1,0 +1,8 @@
+version: "3.8"
+services:
+  qdrant-test:
+    image: qdrant/qdrant:latest
+    ports:
+      - "6334:6333"
+    environment:
+      - QDRANT__STORAGE__STORAGE_PATH=/qdrant/storage
